@@ -1,0 +1,5 @@
+[
+  { "name": "NIFTY", "signal": "Bullish" },
+  { "name": "BANKNIFTY", "signal": "Bearish" },
+  { "name": "SENSEX", "signal": "Neutral" }
+]
